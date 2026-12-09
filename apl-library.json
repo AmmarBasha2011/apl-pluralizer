@@ -1,20 +1,20 @@
 {
-  "name": "pluralizer",
-  "package": "pluralizer",
-  "version": "1.0.0",
-  "title": "مكتبة pluralizer — مكتبة pluralizer للغة APL للغة APL",
-  "description": "مكتبة pluralizer للغة APL. كلمات عربية للغة APL تلف حزمة pluralizer.",
-  "entry": "pluralizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pluralizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pluralizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pluralizer"
+ "name": "pluralizer",
+ "package": "pluralizer",
+ "version": "1.0.0",
+ "title": "مكتبة pluralizer للغة APL",
+ "description": "مكتبة pluralizer للغة APL. كلمات عربية للغة APL تلف حزمة pluralizer.",
+ "entry": "pluralizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pluralizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pluralizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pluralizer"
 }
