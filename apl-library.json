@@ -3,7 +3,7 @@
  "package": "pluralizer",
  "version": "1.0.0",
  "title": "مكتبة pluralizer للغة APL",
- "description": "مكتبة pluralizer للغة APL. كلمات عربية للغة APL تلف حزمة pluralizer.",
+ "description": "تحويل الكلمات بين المفرد والجمع بأسماء عربية: القواعد والتخصيص.",
  "entry": "pluralizer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
